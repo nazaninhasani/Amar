@@ -1,0 +1,2 @@
+﻿Test,F_statistic,Numerator_df,Denominator_df,P_value,Alpha
+Joint Wald F: Age and Sex,111.36050067664178,2,15,1.0004095079484886e-09,0.05

@@ -1,0 +1,2 @@
+﻿Test,F_statistic,Numerator_df,Denominator_df,P_value,Alpha
+Survey-adjusted Wald F,41.5193243140671,2,15,7.677230338505375e-07,0.05
