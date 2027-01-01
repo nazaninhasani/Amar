@@ -1,0 +1,9 @@
+Diagnostic,Value
+Sample size,5983.0
+Breusch-Pagan LM,48.60911714285285
+Breusch-Pagan P-value,2.7839685661334173e-11
+Studentized residuals > 3,73.0
+Cook's D > 4/n,280.0
+High leverage observations,27.0
+Maximum Cook's D,0.010994660410906907
+Maximum leverage,0.001035153099955841

@@ -1,0 +1,2 @@
+Test,F_statistic,Numerator_df,Denominator_df,P_value,R2_increase
+Partial F-test: Adding Sex,390.3403107930478,1,5980,3.2291767076548103e-84,0.06099846308178114
