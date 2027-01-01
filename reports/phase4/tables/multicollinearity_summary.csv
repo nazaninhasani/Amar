@@ -1,0 +1,6 @@
+Metric,Value
+Sample size,5983
+Maximum VIF,1.000362741994347
+Maximum absolute correlation,0.019042333373434278
+Condition number,1.019227141339717
+Conclusion,No serious multicollinearity detected.
